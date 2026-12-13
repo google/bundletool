@@ -436,8 +436,8 @@ public abstract class InstallApksCommand {
                 .setFlagName(ALLOW_DOWNGRADE_FLAG.getName())
                 .setOptional(true)
                 .setDescription(
-                    "If set, allows APKs to be installed on the device even if the app is already "
-                        + "installed with a lower version code.")
+                    "If set, allows installation of APKs with a lower version code than the "
+                        + "installed app.")
                 .build())
         .addFlag(
             FlagDescription.builder()
